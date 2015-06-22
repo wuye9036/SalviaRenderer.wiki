@@ -13,7 +13,7 @@ SALVIA is a pure object-oriented software 3D renderer with a programmable pipeli
 
 SALVIA是一个面向对象实现的纯软件3D光栅化渲染器，并借助于LLVM实现了接近完整的类HLSL的Shader语言编译器级运行时。渲染器的接口、操作和实现充分吸收了现代图形API如D3D10和OpenGL的优势。
 
-<img src#"http://softart.googlecode.com/files/Sponza_0.png" width#320/>
+<img src="http://softart.googlecode.com/files/Sponza_0.png" width#320/>
 
 ### Overview ###
 
