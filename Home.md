@@ -1,5 +1,4 @@
 # SALVIA: A Direct3D 10+ like software renderer  #
-<g:plusone size#"medium"></g:plusone>
 
 ## Highlight ##
 
@@ -54,6 +53,6 @@ TODO
 
 ### Mirrors ###
 
-  * [https://bitbucket.org/wuye9036/salvia Bitbucket]
-  * [http://salvia.codeplex.com/ CodePlex] ||
-  * [https://sourceforge.net/projects/salvia/ Sourceforge]
+  * https://bitbucket.org/wuye9036/salvia
+  * http://salvia.codeplex.com/
+  * https://sourceforge.net/projects/salvia/
