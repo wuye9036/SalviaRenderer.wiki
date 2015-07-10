@@ -2,7 +2,7 @@
 
 ## Highlight ##
 
-**Dec 23, 2014**
+**Jul 10, 2015**
   *  **0.5.8 is available. Ported code repository from Mercurial/Hg to Git.**
   *  **0.5.8发布！代码库移植到Git中，并减少了80%代码库的下载量。**
 
