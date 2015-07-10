@@ -1,3 +1,9 @@
+# 0.5.8 (Jul 10, 2015) #
+  * Ported code repository from Hg to Git
+    * Separated resources and third parties from main repository
+  * Upgrade LLVM to 3.6.1
+  * Removed most MSVC 12.0 level 3 warnings.
+
 # 0.5.7 (Dec 22, 2014) #
   * Feature and improvements
     * *New sample framework is available.* Playback, interactive, benchmark and testing support are integrated to one framework
