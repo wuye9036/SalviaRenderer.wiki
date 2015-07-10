@@ -3,8 +3,8 @@
 ## Highlight ##
 
 **Dec 23, 2014**
-  *  **0.5.7 is available. We have a brand new sample framework, code could be shared among samples, benchmarks and tests.**
-  *  **0.5.7发布！提供了全新的样例框架，可以最大限度的在测试、样例和性能评测程序之间共享同一份代码。**
+  *  **0.5.8 is available. Ported code repository from Mercurial/Hg to Git.**
+  *  **0.5.8发布！代码库移植到Git中，并减少了80%代码库的下载量。**
 
 ### Introduction ###
 
